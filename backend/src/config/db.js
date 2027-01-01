@@ -13,7 +13,7 @@ const pool = mysql.createPool({
   connectionLimit: 10,
   queueLimit: 0,
  decimalNumbers: true,
-  ssl: { rejectUnauthorized: false },
+  ssl: { minVersion: 'TLSv1.2', rejectUnauthorized: true },
 });
 
 
